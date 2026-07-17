@@ -1,6 +1,6 @@
-# FP Mentor
+# fp-layers
 
-依據《Grokking Simplicity》（簡約之道）的核心概念打造的程式碼分析 CLI 工具。
+依據《Grokking Simplicity》的「分層設計（Stratified Design）」概念打造的程式碼分析 CLI 工具。
 
 掃描 JavaScript / TypeScript 專案，自動：
 
@@ -13,30 +13,30 @@
 在你的專案中安裝（擇一）：
 
 ```bash
-yarn add -D fp-mentor
-npm  install -D fp-mentor
-pnpm add -D fp-mentor
+yarn add -D fp-layers
+npm  install -D fp-layers
+pnpm add -D fp-layers
 ```
 
 或從 GitHub 直接安裝：
 
 ```bash
-yarn add -D github:YOUR_ACCOUNT/fp-mentor
+yarn add -D github:YOUR_ACCOUNT/fp-layers
 ```
 
 ## 使用
 
 ```bash
-yarn fp            # 分析當前目錄
-yarn fp src        # 指定資料夾
+yarn fpl            # 分析當前目錄
+yarn fpl src        # 指定資料夾
 ```
 
-（npm 使用 `npx fp src`、pnpm 使用 `pnpm fp src`）
+（npm 使用 `npx fpl src`、pnpm 使用 `pnpm fpl src`）
 
 也可以在你專案的 `package.json` 加入 script，像 vitest 一樣使用：
 
 ```jsonc
-"scripts": { "fp": "fp src" }
+"scripts": { "fp": "fpl src" }
 ```
 
 ### 輸出範例
@@ -88,8 +88,8 @@ src/
 ## 開發
 
 ```bash
-git clone https://github.com/YOUR_ACCOUNT/fp-mentor.git
-cd fp-mentor
+git clone https://github.com/YOUR_ACCOUNT/fp-layers.git
+cd fp-layers
 yarn && yarn compile
 node out/cli.js sample     # 用內附範例測試
 ```
