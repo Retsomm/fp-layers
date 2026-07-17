@@ -1,0 +1,8 @@
+node_modules/
+out/
+*.fp.js
+*.fp.ts
+*.fp.jsx
+*.fp.tsx
+fp-report.html
+.DS_Store
