@@ -21,7 +21,7 @@ pnpm add -D fp-layers
 或從 GitHub 直接安裝：
 
 ```bash
-yarn add -D github:YOUR_ACCOUNT/fp-layers
+yarn add -D github:Retsomm/fp-layers
 ```
 
 ## 使用
@@ -88,7 +88,7 @@ src/
 ## 開發
 
 ```bash
-git clone https://github.com/YOUR_ACCOUNT/fp-layers.git
+git clone https://github.com/Retsomm/fp-layers.git
 cd fp-layers
 yarn && yarn compile
 node out/cli.js sample     # 用內附範例測試
